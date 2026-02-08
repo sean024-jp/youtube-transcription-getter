@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: transcript-api
+    name: youtube-transcription-getter
     runtime: docker
     region: singapore
     plan: free
